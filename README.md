@@ -1,30 +1,90 @@
 # Daily Tutor
 
-A daily reading recommendation. Each day the site picks one real, human-written
-piece — an essay, lecture, or paper by a named author — and says why it is
-worth your time. No model-generated article text ever appears on the site.
-Deployed at [ericspencer.us/tutor](https://ericspencer.us/tutor) via GitHub
-Pages, built on a daily Actions cron.
+One real, human-written piece a day: read it, write what you remember, and get
+asked again days and months later. Deployed at
+[ericspencer.us/tutor](https://ericspencer.us/tutor) via GitHub Pages.
 
-## How it works
+No model-generated article text ever appears on the site. The optional tutor
+only asks questions about the reader's own note.
 
-`site/library.json` holds the curated bank: title, author, year, source,
-url, topic, estimated reading minutes, and an editor's "why" note per entry.
-`site/generate.py` picks the day's piece deterministically from the calendar
-date (America/Chicago), rotating through the bank so a piece does not repeat
-until every entry has come up once. The page shows that piece's details and
-a link out to the real source, plus the last 14 days of picks computed the
-same way, so a missed day is recoverable without any state file. Pure
-stdlib, no network calls at build time, no API keys.
+## The loop
 
-## Adding an entry
+1. **Read.** Weekdays get pieces of 40 minutes or less; longer ones wait for
+   the weekend. Public-domain pieces open on the site, keep your place, and work
+   offline. The rest link to the source.
+2. **Note.** Write what it said, from memory.
+3. **Question** (optional). A model asks up to three questions about the note.
+4. **Recall.** The note comes back after 2, 7, 21, 60 and 180 days.
 
-Add an object to the `pieces` array in `site/library.json`: `id` (unique,
-kebab-case), `title`, `author`, `year`, `source`, `url`, `topic`, `minutes`,
-and `why` (one or two sentences on what the reader gets out of it, written
-by a person, not generated). If the canonical host blocks automated readers,
-add `fallback_url` with an exact alternate copy; generated pages use that copy
-and the link checker retries transient transport/server failures, then tries
-the fallback only when the canonical URL still fails. Check the URL actually
-loads before adding it.
-Run `python3 site/generate.py && open site/dist/index.html` to preview.
+Notes live in the browser (`localStorage`); Settings has export and import.
+
+## Files
+
+| Path | |
+| --- | --- |
+| `site/library.json` | the pieces |
+| `site/schedule.json` | which piece is on which day |
+| `site/texts/`, `site/texts.json` | public-domain texts, and where each was copied from |
+| `site/src/` | the page |
+| `site/config.json` | site URL and Worker URL |
+| `worker/` | the Cloudflare Worker |
+
+The page picks the day from the reader's clock, so a late build is harmless.
+
+## Develop
+
+```sh
+python3 site/generate.py && python3 -m http.server -d site/dist
+python3 -m unittest discover -s site -p 'test_*.py'
+node --test 'worker/*.test.mjs'
+node site/e2e.mjs                  # needs playwright
+```
+
+## Adding a piece
+
+Add an object to `pieces` in `site/library.json`: `id` (unique, kebab-case),
+`title`, `author`, `year`, `source`, `url`, `topic`, `minutes`, and one of
+
+- `why`: a sentence or two on what the reader gets out of it, written by a
+  person, not generated; or
+- `quote`: a verbatim passage. Tests check it against the text in `site/texts/`.
+
+If the canonical host blocks automated readers, add `fallback_url` with an exact
+alternate copy; the page links to that copy.
+
+To host a public-domain text, add its source and start and end markers to
+`site/texts.json` and run `python3 site/import_text.py`.
+
+Then run `python3 site/schedule.py`. It keeps every day through a week from
+now and plans the rest again with the new piece in it.
+
+## Calendar
+
+Settings has subscribe links. `calendar/all-day.ics` and `calendar/05.ics` to
+`calendar/22.ics` (the hour, Chicago time) each cover the next 90 days.
+
+## Tutor
+
+Off until the reader chooses one.
+
+**A model on this computer.** Any OpenAI-compatible server on `localhost`, such
+as Ollama or LM Studio. The page's content policy allows no other destination
+except the Worker, which this mode never calls. Ollama must be told to accept
+the site:
+
+```sh
+OLLAMA_ORIGINS=https://ericspencer.us ollama serve
+```
+
+Use Chrome or Firefox; Safari does not let a secure page call `localhost`.
+
+**Cloudflare Workers AI.** Hidden until a Worker is deployed:
+
+```sh
+cd worker && npx wrangler deploy
+```
+
+Put the URL it prints in `ai_endpoint` in `site/config.json`. The Worker stores
+and logs nothing, answers only the origins in `ALLOWED_ORIGINS`, and allows 10
+questions a minute per address. The origin check stops other sites, not scripts:
+on a paid Workers plan, watch usage.

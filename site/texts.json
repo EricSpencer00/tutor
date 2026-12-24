@@ -1,0 +1,405 @@
+{
+ "swift-modest-proposal": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/1080/1080-h/1080-h.htm",
+    "start": "It is a melancholy object",
+    "until": "*** END"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "stevenson-idlers": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/386/386-h/386-h.htm",
+    "start": "“Boswell: We grow",
+    "until": "ORDERED SOUTH"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "thoreau-walking": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/1022/1022-h/1022-h.htm",
+    "start": "I wish to speak a word",
+    "until": "*** END"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "faraday-candle": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/14474/pg14474-images.html",
+    "start": "I purpose, in return",
+    "until": "LECTURE II."
+   }
+  ],
+  "drop": [
+   "^\\[Illustration"
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "nightingale-ventilation": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+    "start": "First rule of nursing",
+    "until": "II.—HEALTH"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "peirce-fixation-belief": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/The_Fixation_of_Belief",
+    "start": "Few persons care",
+    "until": "Notes"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "lincoln-second-inaugural": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/Abraham_Lincoln's_Second_Inaugural_Address",
+    "start": "Fellow-countrymen",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "forster-machine-stops": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/The_Machine_Stops/Chapter_I",
+    "start": "Imagine",
+    "until": "Retrieved from",
+    "heading": "I. The Air-Ship"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/The_Machine_Stops/Chapter_II",
+    "start": "By a vestibule",
+    "until": "Retrieved from",
+    "heading": "II. The Mending Apparatus"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/The_Machine_Stops/Chapter_III",
+    "start": "During the years",
+    "until": "Retrieved from",
+    "heading": "III. The Homeless"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "douglass-fourth-july": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F",
+    "start": "Mr. President",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "dewey-pedagogic-creed": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/My_Pedagogic_Creed",
+    "start": "I believe that all education",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "carroll-tortoise": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles",
+    "start": "Achilles had overtaken",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "poe-composition": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/The_Philosophy_of_Composition",
+    "start": "CHARLES DICKENS",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "dubois-strivings": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/408/pg408-images.html",
+    "start": "O water, voice",
+    "until": "II. Of the Dawn"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "woolf-modern-fiction": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/64457/pg64457-images.html",
+    "start": "In making any survey",
+    "until": "Jane Eyre and"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "bacon-studies": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+    "start": "STUDIES serve",
+    "until": "Of Faction"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "twain-cooper": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/3172/pg3172-images.html",
+    "start": "The Pathfinder and The Deerslayer",
+    "until": "*** END"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "huxley-chalk": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/1315/pg1315-images.html",
+    "start": "If a well were sunk",
+    "until": "THE PRINCIPAL SUBJECTS"
+   }
+  ],
+  "strip": [
+   "(?<=[A-Za-z.,;:\\\"])(5[7-9]|[67]\\d|8\\d)(?=[\\s,;.]|$)",
+   "\\s?\\[\\d{1,3}\\]"
+  ],
+  "drop": [
+   "^\\* See Appendix"
+  ]
+ },
+ "emerson-self-reliance": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html",
+    "start": "\"Ne te qu",
+    "until": "FRIENDSHIP."
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "fabre-sacred-beetle": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/66743/pg66743-images.html",
+    "start": "It happened like this",
+    "until": "Chapter ii"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "clifford-ethics-belief": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/The_Ethics_of_Belief",
+    "start": "I.—The Duty of Inquiry",
+    "until": "References"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "seneca-shortness-life": {
+  "parts": [
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_I",
+    "start": "1. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_II",
+    "start": "2. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_III",
+    "start": "3. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_IV",
+    "start": "4.You will",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_V",
+    "start": "5. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_VI",
+    "start": "6. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_VII",
+    "start": "7. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_VIII",
+    "start": "8. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_IX",
+    "start": "9. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_X",
+    "start": "10. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XI",
+    "start": "11. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XII",
+    "start": "12. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XIII",
+    "start": "13. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XIV",
+    "start": "14. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XV",
+    "start": "15. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XVI",
+    "start": "16. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XVII",
+    "start": "17. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XVIII",
+    "start": "18. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XIX",
+    "start": "19. ",
+    "until": "Retrieved from"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_XX",
+    "start": "20. ",
+    "until": "Retrieved from"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "montaigne-experience": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+    "start": "There is no desire more natural",
+    "until": "APOLOGY"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "thucydides-melian": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/7142/7142-h/7142-h.htm",
+    "start": "The next summer Alcibiades",
+    "until": "About the same time the Argives"
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ },
+ "darwin-origin-ch4": {
+  "parts": [
+   {
+    "url": "https://www.gutenberg.org/files/1228/1228-h/1228-h.htm",
+    "start": "How will the struggle",
+    "until": "CHAPTER V."
+   }
+  ],
+  "strip": [
+   "\\s?\\[\\d{1,3}\\]"
+  ]
+ }
+}
