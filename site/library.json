@@ -265,7 +265,8 @@
       "url": "https://www.sfu.ca/~allen/Ackerlof.pdf",
       "topic": "Economics",
       "minutes": 30,
-      "why": "Shows a market can collapse entirely because the seller knows more than the buyer. Once you see it you will find it in hiring, insurance, and app stores."
+      "why": "Shows a market can collapse entirely because the seller knows more than the buyer. Once you see it you will find it in hiring, insurance, and app stores.",
+      "fallback_url": "https://web.archive.org/web/2023/https://www.sfu.ca/~allen/Ackerlof.pdf"
     },
     {
       "id": "coase-nature-of-firm",
@@ -420,7 +421,8 @@
       "url": "http://neuralnetworksanddeeplearning.com/chap1.html",
       "topic": "Machine learning",
       "minutes": 60,
-      "why": "Builds a working network from nothing, with the maths derived rather than quoted. If backpropagation has never quite clicked, this is the chapter that does it."
+      "why": "Builds a working network from nothing, with the maths derived rather than quoted. If backpropagation has never quite clicked, this is the chapter that does it.",
+      "fallback_url": "https://web.archive.org/web/2023/http://neuralnetworksanddeeplearning.com/chap1.html"
     },
     {
       "id": "tymoczko-geometry-chords",
@@ -464,7 +466,8 @@
       "url": "https://www.inf.fu-berlin.de/lehre/pmo/eng/Sagan-Baloney.pdf",
       "topic": "Science",
       "minutes": 30,
-      "why": "A toolkit for skeptical thinking with a list of the common fallacies, written by someone who took cranks seriously enough to answer them properly."
+      "why": "A toolkit for skeptical thinking with a list of the common fallacies, written by someone who took cranks seriously enough to answer them properly.",
+      "fallback_url": "https://web.archive.org/web/2023/https://www.inf.fu-berlin.de/lehre/pmo/eng/Sagan-Baloney.pdf"
     },
     {
       "id": "darwin-origin-ch4",
@@ -618,7 +621,8 @@
       "url": "https://otherfutures.nl/uploads/documents/le-guin-the-carrier-bag-theory-of-fiction.pdf",
       "topic": "Literature",
       "minutes": 20,
-      "why": "Argues the first tool was a container, not a weapon, and that we tell the wrong kind of story because we think it was a spear. Changes what you notice in any narrative afterwards."
+      "why": "Argues the first tool was a container, not a weapon, and that we tell the wrong kind of story because we think it was a spear. Changes what you notice in any narrative afterwards.",
+      "fallback_url": "https://web.archive.org/web/2023/https://otherfutures.nl/uploads/documents/le-guin-the-carrier-bag-theory-of-fiction.pdf"
     },
     {
       "id": "tufte-powerpoint",

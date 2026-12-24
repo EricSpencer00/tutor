@@ -24,6 +24,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 BOT_BLOCKED = {
     "www.feynmanlectures.caltech.edu",
     "www.etsy.com",
+    "www.w3.org",  # refuses GitHub's runners; full text confirmed from elsewhere
 }
 
 STOP = {"the", "a", "an", "of", "on", "in", "to", "and", "for", "about", "is",
