@@ -1,5 +1,5 @@
 {
-  "_note": "Curated bank of human-written pieces. Each entry points at writing by a named person. Nothing here is model-generated. 'why' is an editor's note, not a summary — it says what you get out of reading it.",
+  "_note": "Curated bank of human-written pieces by named authors. Nothing here is model-generated. Each entry has a 'why' (an editor's note) or a 'quote' (a verbatim passage from the piece, checked against its text).",
   "pieces": [
     {
       "id": "hamming-your-research",
@@ -131,7 +131,8 @@
       "url": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
       "topic": "Computing",
       "minutes": 35,
-      "why": "A description of hypertext and personal computing written before either existed, by the man who ran American wartime science. He gets the mechanism wrong and the idea exactly right."
+      "why": "A description of hypertext and personal computing written before either existed, by the man who ran American wartime science. He gets the mechanism wrong and the idea exactly right.",
+      "fallback_url": "https://www.w3.org/History/1945/vbush/vbush-all.shtml"
     },
     {
       "id": "lamport-time-clocks",
@@ -473,7 +474,7 @@
       "source": "Project Gutenberg",
       "url": "https://www.gutenberg.org/files/1228/1228-h/1228-h.htm#link2HCH0004",
       "topic": "Biology",
-      "minutes": 70,
+      "minutes": 66,
       "why": "Darwin argues carefully, anticipates his own objections, and never overstates. Read it as a model of how to make a case you know will be attacked."
     },
     {
@@ -561,7 +562,7 @@
       "source": "Project Gutenberg",
       "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm#link2HCH0113",
       "topic": "Philosophy",
-      "minutes": 60,
+      "minutes": 106,
       "why": "Montaigne invented the essay by writing down what he actually thought, doubts included. This one is about learning from your own life rather than from authorities."
     },
     {
@@ -569,8 +570,8 @@
       "title": "On the Shortness of Life",
       "author": "Seneca",
       "year": 49,
-      "source": "Project Gutenberg",
-      "url": "https://www.gutenberg.org/files/56075/56075-h/56075-h.htm",
+      "source": "tr. J. W. Basore, Wikisource",
+      "url": "https://en.wikisource.org/wiki/On_the_shortness_of_life",
       "topic": "Philosophy",
       "minutes": 45,
       "why": "The claim is that life is long enough and you are spending it badly. Two thousand years old and still specific about how."
@@ -583,7 +584,7 @@
       "source": "Project Gutenberg",
       "url": "https://www.gutenberg.org/files/7142/7142-h/7142-h.htm",
       "topic": "History",
-      "minutes": 25,
+      "minutes": 12,
       "why": "Athens tells a small island that the strong do what they can and the weak suffer what they must, and the island argues back. The oldest honest conversation about power."
     },
     {
@@ -676,7 +677,7 @@
     },
     {
       "id": "gall-systemantics",
-      "title": "Galls Law and the Systems Bible",
+      "title": "Gall's Law and the Systems Bible",
       "author": "John Gall",
       "year": 1975,
       "source": "Systemantics",
@@ -698,7 +699,7 @@
     },
     {
       "id": "chomsky-syntactic",
-      "title": "Chomskys Review of Skinners Verbal Behavior",
+      "title": "Chomsky's Review of Skinner's Verbal Behavior",
       "author": "Noam Chomsky",
       "year": 1959,
       "source": "Language",
@@ -728,6 +729,347 @@
       "topic": "Philosophy",
       "minutes": 12,
       "why": "On how a research field can generate endless rigorous work about something nobody should care about. A useful test to run on your own projects."
+    },
+    {
+      "id": "meadows-leverage-points",
+      "title": "Leverage Points: Places to Intervene in a System",
+      "author": "Donella H. Meadows",
+      "year": 1999,
+      "source": "The Donella Meadows Project",
+      "url": "https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf",
+      "topic": "Systems thinking",
+      "minutes": 25,
+      "why": "Meadows ranks the places where an intervention can change a system, from tweaking numbers to changing the rules and goals. The list is short, memorable, and a useful antidote to confusing visible activity with real leverage."
+    },
+    {
+      "id": "freeman-tyranny-structurelessness",
+      "title": "The Tyranny of Structurelessness",
+      "author": "Jo Freeman",
+      "year": 1970,
+      "source": "essay",
+      "url": "https://www.jofreeman.com/joreen/tyranny.htm",
+      "topic": "Organizations",
+      "minutes": 25,
+      "why": "A warning that groups without visible structure still develop informal power—and that refusing to name it makes it harder to challenge. Read it for a sharper vocabulary for meetings, movements, and teams."
+    },
+    {
+      "id": "clark-extended-mind",
+      "title": "The Extended Mind",
+      "author": "Andy Clark and David J. Chalmers",
+      "year": 1998,
+      "source": "Analysis",
+      "url": "https://consc.net/papers/extended.html",
+      "topic": "Philosophy of mind",
+      "minutes": 35,
+      "why": "The notebook in Otto's pocket is the paper's simple test: if an external tool plays the same role as memory, why draw the boundary at the skull? It turns a thought experiment into a precise argument about mind and environment."
+    },
+    {
+      "id": "engelbart-augmenting-intellect",
+      "title": "Augmenting Human Intellect: A Conceptual Framework",
+      "author": "Douglas C. Engelbart",
+      "year": 1962,
+      "source": "SRI report",
+      "url": "https://www.dougengelbart.org/content/view/138",
+      "topic": "Computing",
+      "minutes": 120,
+      "why": "Engelbart treats tools, notation, training, and organizations as one system for improving human problem-solving. Long, technical, and startlingly concrete about interfaces that still feel futuristic."
+    },
+    {
+      "id": "ritchie-development-c",
+      "title": "The Development of the C Language",
+      "author": "Dennis M. Ritchie",
+      "year": 1993,
+      "source": "HOPL II paper",
+      "url": "https://cm-bell-labs.github.io/who/dmr/hopl.html",
+      "topic": "Programming",
+      "minutes": 20,
+      "why": "Ritchie explains C as an accumulation of constraints, accidents, and useful ideas rather than a clean design handed down whole. It is a rare language history told by the person who made the decisions."
+    },
+    {
+      "id": "weiser-computer-21st-century",
+      "title": "The Computer for the 21st Century",
+      "author": "Mark Weiser",
+      "year": 1991,
+      "source": "Scientific American",
+      "url": "https://worrydream.com/refs/Weiser_1991_-_The_Computer_for_the_21st_Century.pdf",
+      "topic": "Ubiquitous computing",
+      "minutes": 30,
+      "why": "Weiser's central idea is that the best computer disappears into the room instead of demanding attention. Compare his calm predictions with the devices now competing for every spare second."
+    },
+    {
+      "id": "ostrom-beyond-markets-states",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "author": "Elinor Ostrom",
+      "year": 2009,
+      "source": "Nobel Prize lecture",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+      "topic": "Economics",
+      "minutes": 40,
+      "why": "Ostrom shows why commons are not doomed to either privatization or central control, then replaces the false binary with a study of how people actually govern shared resources. The cases make the institutional design principles stick."
+    },
+    {
+      "id": "searle-minds-brains-programs",
+      "title": "Minds, Brains, and Programs",
+      "author": "John R. Searle",
+      "year": 1980,
+      "source": "Behavioral and Brain Sciences",
+      "url": "https://www.cs.tufts.edu/comp/50cog/readings/searle.html",
+      "topic": "Artificial intelligence",
+      "minutes": 40,
+      "why": "The Chinese Room argument is the hook, but the real value is Searle's distinction between manipulating symbols and understanding them. Read it alongside Turing to see two radically different answers to the same question."
+    },
+    {
+      "id": "carson-obligation-endure",
+      "title": "The Obligation to Endure",
+      "author": "Rachel Carson",
+      "year": 1962,
+      "source": "Silent Spring",
+      "url": "https://ejcj.orfaleacenter.ucsb.edu/wp-content/uploads/2017/06/1962.-Rachel-Carson-Silent-Spring.pdf",
+      "topic": "Environmental science",
+      "minutes": 20,
+      "why": "Carson makes the case against treating living systems as empty surfaces for chemical experiments. The chapter is precise about mechanisms, restrained in tone, and still a model for explaining a slow-moving risk."
+    },
+    {
+      "id": "dewey-pedagogic-creed",
+      "title": "My Pedagogic Creed",
+      "author": "John Dewey",
+      "year": 1897,
+      "source": "The School Journal",
+      "url": "https://en.wikisource.org/wiki/My_Pedagogic_Creed",
+      "topic": "Education",
+      "minutes": 17,
+      "why": "Dewey reduces education to a few commitments about experience, society, and the child's own activity. The short sections are a useful check on whether a teaching system is built around learning or around delivery."
+    },
+    {
+      "id": "miller-magical-number",
+      "title": "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information",
+      "author": "George A. Miller",
+      "year": 1956,
+      "source": "Psychological Review",
+      "url": "https://labs.la.utexas.edu/gilden/files/2016/04/MagicNumberSeven-Miller1956.pdf",
+      "topic": "Psychology",
+      "minutes": 25,
+      "why": "Miller's experiments connect memory span, chunking, and information theory, while also showing how a memorable phrase can outlive the nuance around it. Read the whole paper before repeating the number."
+    },
+    {
+      "id": "liskov-data-abstraction",
+      "title": "Data Abstraction and Hierarchy",
+      "author": "Barbara Liskov",
+      "year": 1987,
+      "source": "OOPSLA keynote",
+      "url": "https://www.cs.tufts.edu/~nr/cs257/archive/barbara-liskov/data-abstraction-and-hierarchy.pdf",
+      "topic": "Software engineering",
+      "minutes": 25,
+      "why": "Liskov separates the durable idea—data abstraction—from the organizational pattern often bundled with it—hierarchy. That distinction still pays off when a codebase confuses a clean interface with a deep inheritance tree."
+    },
+    {
+      "id": "swift-modest-proposal",
+      "title": "A Modest Proposal",
+      "author": "Jonathan Swift",
+      "year": 1729,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1080/1080-h/1080-h.htm",
+      "topic": "Satire",
+      "minutes": 14,
+      "quote": "I have been assured by a very knowing American of my acquaintance in London, that a young healthy child well nursed, is, at a year old, a most delicious nourishing and wholesome food, whether stewed, roasted, baked, or boiled"
+    },
+    {
+      "id": "stevenson-idlers",
+      "title": "An Apology for Idlers",
+      "author": "Robert Louis Stevenson",
+      "year": 1877,
+      "source": "Virginibus Puerisque, Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/386/386-h/386-h.htm",
+      "topic": "Literature",
+      "minutes": 16,
+      "quote": "Extreme busyness, whether at school or college, kirk or market, is a symptom of deficient vitality; and a faculty for idleness implies a catholic appetite and a strong sense of personal identity."
+    },
+    {
+      "id": "thoreau-walking",
+      "title": "Walking",
+      "author": "Henry David Thoreau",
+      "year": 1862,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1022/1022-h/1022-h.htm",
+      "topic": "Nature",
+      "minutes": 52,
+      "quote": "The West of which I speak is but another name for the Wild; and what I have been preparing to say is, that in Wildness is the preservation of the World."
+    },
+    {
+      "id": "faraday-candle",
+      "title": "The Chemical History of a Candle, Lecture I",
+      "author": "Michael Faraday",
+      "year": 1861,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14474/pg14474-images.html",
+      "topic": "Chemistry",
+      "minutes": 24,
+      "quote": "There is no better, there is no more open door by which you can enter into the study of natural philosophy, than by considering the physical phenomena of a candle."
+    },
+    {
+      "id": "nightingale-ventilation",
+      "title": "Ventilation and Warming (Notes on Nursing, Ch. 1)",
+      "author": "Florence Nightingale",
+      "year": 1859,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+      "topic": "Medicine",
+      "minutes": 12,
+      "quote": "First rule of nursing, to keep the air within as pure as the air without."
+    },
+    {
+      "id": "peirce-fixation-belief",
+      "title": "The Fixation of Belief",
+      "author": "Charles S. Peirce",
+      "year": 1877,
+      "source": "Popular Science Monthly, Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Fixation_of_Belief",
+      "topic": "Philosophy",
+      "minutes": 30,
+      "quote": "The irritation of doubt is the only immediate motive for the struggle to attain belief."
+    },
+    {
+      "id": "lincoln-second-inaugural",
+      "title": "Second Inaugural Address",
+      "author": "Abraham Lincoln",
+      "year": 1865,
+      "source": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_Inaugural_Address",
+      "topic": "History",
+      "minutes": 3,
+      "quote": "Both read the same Bible, and pray to the same God; and each invokes his aid against the other."
+    },
+    {
+      "id": "forster-machine-stops",
+      "title": "The Machine Stops",
+      "author": "E. M. Forster",
+      "year": 1909,
+      "source": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Machine_Stops",
+      "topic": "Fiction",
+      "minutes": 52,
+      "quote": "Let your ideas be second-hand, and if possible tenth-hand, for then they will be far removed from that disturbing element – direct observation."
+    },
+    {
+      "id": "douglass-fourth-july",
+      "title": "What to the Slave Is the Fourth of July?",
+      "author": "Frederick Douglass",
+      "year": 1852,
+      "source": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F",
+      "topic": "History",
+      "minutes": 44,
+      "quote": "This Fourth July is yours, not mine."
+    },
+    {
+      "id": "carroll-tortoise",
+      "title": "What the Tortoise Said to Achilles",
+      "author": "Lewis Carroll",
+      "year": 1895,
+      "source": "Mind, Wikisource",
+      "url": "https://en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles",
+      "topic": "Logic",
+      "minutes": 5,
+      "quote": "Whatever Logic is good enough to tell me is worth writing down"
+    },
+    {
+      "id": "poe-composition",
+      "title": "The Philosophy of Composition",
+      "author": "Edgar Allan Poe",
+      "year": 1846,
+      "source": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Philosophy_of_Composition",
+      "topic": "Writing",
+      "minutes": 20,
+      "quote": "It is my design to render it manifest that no one point in its composition is referable either to accident or intuition – that the work proceeded step by step, to its completion, with the precision and rigid consequence of a mathematical problem."
+    },
+    {
+      "id": "dubois-strivings",
+      "title": "Of Our Spiritual Strivings (The Souls of Black Folk, Ch. 1)",
+      "author": "W. E. B. Du Bois",
+      "year": 1903,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/408/pg408-images.html",
+      "topic": "Sociology",
+      "minutes": 13,
+      "quote": "It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity."
+    },
+    {
+      "id": "woolf-modern-fiction",
+      "title": "Modern Fiction",
+      "author": "Virginia Woolf",
+      "year": 1925,
+      "source": "The Common Reader, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64457/pg64457-images.html",
+      "topic": "Literature",
+      "minutes": 14,
+      "quote": "Life is not a series of gig lamps symmetrically arranged; but a luminous halo, a semi-transparent envelope surrounding us from the beginning of consciousness to the end."
+    },
+    {
+      "id": "bacon-studies",
+      "title": "Of Studies",
+      "author": "Francis Bacon",
+      "year": 1625,
+      "source": "Essays, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+      "topic": "Education",
+      "minutes": 2,
+      "quote": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested"
+    },
+    {
+      "id": "twain-cooper",
+      "title": "Fenimore Cooper's Literary Offences",
+      "author": "Mark Twain",
+      "year": 1895,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3172/pg3172-images.html",
+      "topic": "Writing",
+      "minutes": 21,
+      "quote": "He prized his broken twig above all the rest of his effects, and worked it the hardest."
+    },
+    {
+      "id": "huxley-chalk",
+      "title": "On a Piece of Chalk",
+      "author": "Thomas Henry Huxley",
+      "year": 1868,
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1315/pg1315-images.html",
+      "topic": "Geology",
+      "minutes": 36,
+      "quote": "A great chapter of the history of the world is written in the chalk."
+    },
+    {
+      "id": "emerson-self-reliance",
+      "title": "Self-Reliance",
+      "author": "Ralph Waldo Emerson",
+      "year": 1841,
+      "source": "Essays, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html",
+      "topic": "Philosophy",
+      "minutes": 43,
+      "quote": "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines."
+    },
+    {
+      "id": "fabre-sacred-beetle",
+      "title": "The Sacred Beetle",
+      "author": "J. Henri Fabre",
+      "year": 1897,
+      "source": "tr. A. Teixeira de Mattos, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/66743/pg66743-images.html",
+      "topic": "Natural history",
+      "minutes": 35,
+      "quote": "Here are the scavengers at work, the Beetles whose proud mission it is to purge the soil of its filth."
+    },
+    {
+      "id": "clifford-ethics-belief",
+      "title": "The Ethics of Belief",
+      "author": "William Kingdon Clifford",
+      "year": 1877,
+      "source": "Contemporary Review, Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Ethics_of_Belief",
+      "topic": "Philosophy",
+      "minutes": 43,
+      "quote": "But if the belief has been accepted on insufficient evidence, the pleasure is a stolen one."
     }
   ]
 }

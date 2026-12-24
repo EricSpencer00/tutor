@@ -64,7 +64,7 @@ def fetch(url):
 
         if result[0] not in RETRYABLE_STATUSES or attempt == FETCH_ATTEMPTS - 1:
             return result
-        time.sleep(0.25)
+        time.sleep(5 if result[0] == 429 else 0.25)
 
     return result
 
@@ -108,7 +108,7 @@ def check_url(piece, url):
     hits = sum(1 for w in words if w in text)
     if surname in text or hits >= max(1, len(words) // 2):
         return piece, "OK", f"html, {hits}/{len(words)} title words, author={'y' if surname in text else 'n'}"
-    return piece, "SUSPECT", f"content match weak ({hits}/{len(words)} words, no '{surname}') at {final}"
+    return piece, "SUSPECT", f"content match weak ({hits}/{len(words)} words, no '{surname}') at {final}, {len(body)} bytes: {' '.join(text.split())[:120]!r}"
 
 
 def source_urls(piece):
