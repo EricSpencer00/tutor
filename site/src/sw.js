@@ -1,6 +1,6 @@
 // Network first, so a new build shows at once; the last good copy when offline.
-const CACHE = "tutor-1";
-const SHELL = ["./", "app.js", "tutor.js", "style.css", "icon.svg", "manifest.webmanifest"];
+const CACHE = "tutor-2";
+const SHELL = ["./", "app.js", "style.css", "icon.svg", "manifest.webmanifest"];
 
 async function keepWeek(cache) {
   const page = await (await cache.match("./")).text();

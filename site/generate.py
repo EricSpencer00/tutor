@@ -79,14 +79,12 @@ def render_page(piece, date, start=None, ids=None):
         "start": start.isoformat(),
         "days": [index[i] for i in ids],
         "pieces": [public(p) for p in PIECES],
-        "ai": CONFIG["ai_endpoint"],
         "site": CONFIG["site_url"],
         "repo": REPO,
         "hours": list(FEED_HOURS),
     }
     note = html.escape(piece["why"]) if "why" in piece else f"<q>{html.escape(piece['quote'])}</q>"
     values = {
-        "CONNECT": " ".join(filter(None, ["'self'", CONFIG["ai_endpoint"], "http://localhost:*", "http://127.0.0.1:*"])),
         "TITLE": html.escape(piece["title"]),
         "BYLINE": html.escape(f"{piece['author']}, {year_label(piece['year'])}"),
         "SOURCE": html.escape(piece["source"]),

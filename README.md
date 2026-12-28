@@ -1,22 +1,9 @@
 # Daily Tutor
 
-One real, human-written piece a day: read it, write what you remember, and get
-asked again days and months later. Deployed at
+One real, human-written piece a day. Deployed at
 [ericspencer.us/tutor](https://ericspencer.us/tutor) via GitHub Pages.
 
-No model-generated article text ever appears on the site. The optional tutor
-only asks questions about the reader's own note.
-
-## The loop
-
-1. **Read.** Weekdays get pieces of 40 minutes or less; longer ones wait for
-   the weekend. Public-domain pieces open on the site, keep your place, and work
-   offline. The rest link to the source.
-2. **Note.** Write what it said, from memory.
-3. **Question** (optional). A model asks up to three questions about the note.
-4. **Recall.** The note comes back after 2, 7, 21, 60 and 180 days.
-
-Notes live in the browser (`localStorage`); Settings has export and import.
+No model-generated text appears on the site, and the site calls no model.
 
 ## Files
 
@@ -26,8 +13,7 @@ Notes live in the browser (`localStorage`); Settings has export and import.
 | `site/schedule.json` | which piece is on which day |
 | `site/texts/`, `site/texts.json` | public-domain texts, and where each was copied from |
 | `site/src/` | the page |
-| `site/config.json` | site URL and Worker URL |
-| `worker/` | the Cloudflare Worker |
+| `site/config.json` | site URL |
 
 The page picks the day from the reader's clock, so a late build is harmless.
 
@@ -36,7 +22,6 @@ The page picks the day from the reader's clock, so a late build is harmless.
 ```sh
 python3 site/generate.py && python3 -m http.server -d site/dist
 python3 -m unittest discover -s site -p 'test_*.py'
-node --test 'worker/*.test.mjs'
 node site/e2e.mjs                  # needs playwright
 ```
 
@@ -62,29 +47,3 @@ now and plans the rest again with the new piece in it.
 
 Settings has subscribe links. `calendar/all-day.ics` and `calendar/05.ics` to
 `calendar/22.ics` (the hour, Chicago time) each cover the next 90 days.
-
-## Tutor
-
-Off until the reader chooses one.
-
-**A model on this computer.** Any OpenAI-compatible server on `localhost`, such
-as Ollama or LM Studio. The page's content policy allows no other destination
-except the Worker, which this mode never calls. Ollama must be told to accept
-the site:
-
-```sh
-OLLAMA_ORIGINS=https://ericspencer.us ollama serve
-```
-
-Use Chrome or Firefox; Safari does not let a secure page call `localhost`.
-
-**Cloudflare Workers AI.** Hidden until a Worker is deployed:
-
-```sh
-cd worker && npx wrangler deploy
-```
-
-Put the URL it prints in `ai_endpoint` in `site/config.json`. The Worker stores
-and logs nothing, answers only the origins in `ALLOWED_ORIGINS`, and allows 10
-questions a minute per address. The origin check stops other sites, not scripts:
-on a paid Workers plan, watch usage.
