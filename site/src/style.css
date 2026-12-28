@@ -23,7 +23,7 @@ header.site nav { display: flex; gap: 1.4rem; }
 header.site .brand { font-weight: 600; color: var(--fg); }
 header.site a[aria-current] { color: var(--fg); }
 
-.meta, .byline, label, button, .button, select, input, .small, .list, h2, .site-foot { font-family: var(--sans); }
+.meta, .byline, label, button, .button, select, .small, .list, h2, .site-foot { font-family: var(--sans); }
 .meta { font-size: .85rem; color: var(--muted); margin: 0 0 .5rem; }
 h1 { font-size: clamp(1.7rem, 6vw, 2.15rem); line-height: 1.18; margin: 0 0 .5rem; text-wrap: balance; overflow-wrap: break-word; }
 h2 { font-size: .95rem; font-weight: 600; margin: 0 0 .75rem; }
@@ -39,31 +39,19 @@ button, .button {
   background: var(--card); color: var(--fg); text-decoration: none; cursor: pointer;
 }
 .primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-button:disabled { opacity: .5; cursor: default; }
-.quiet { background: none; border: 0; padding: .5rem 0; color: var(--muted); font-weight: 400; text-decoration: underline; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: .8rem; }
 label { display: block; font-size: .95rem; font-weight: 600; margin-bottom: .5rem; }
-textarea, input, select {
   width: 100%; font-size: 1rem; line-height: 1.5; color: var(--fg); background: var(--card);
   border: 1px solid var(--border); border-radius: 8px; padding: .65rem .8rem;
 }
-textarea { font-family: var(--serif); min-height: 6.5rem; resize: vertical; field-sizing: content; }
-select, input { min-height: 2.75rem; }
+select { min-height: 2.75rem; }
 input[type=radio] { width: 1.1rem; min-height: 0; margin: 0; accent-color: var(--accent); }
-.radio { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; margin: 0; font-weight: 400; }
-.field { margin-top: .9rem; }
-.note { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 .8rem; }
-.turn { margin: 1rem 0 0; }
-.turn.you { color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .list { list-style: none; margin: 0; padding: 0; font-size: .92rem; line-height: 1.4; }
 .list a { display: grid; grid-template-columns: 3.6rem 1fr auto; gap: .6rem; padding: .7rem 0; text-decoration: none; }
 .list li + li { border-top: 1px solid var(--border); }
 .list .when, .list .done { color: var(--muted); }
 .list a:hover .what { color: var(--accent); }
-.past { margin-bottom: 1.75rem; }
-.past .note { margin-top: .4rem; }
-.past h2 { margin: 0; }
 .site-foot { margin-top: 3rem; font-size: .8rem; color: var(--muted); display: flex; gap: 1.2rem; }
 
 .reader h2 { font-size: 1.05rem; margin: 2.2rem 0 1rem; }
